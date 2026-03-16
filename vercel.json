@@ -1,0 +1,8 @@
+{
+  "crons": [
+    {
+      "path": "/api/admin/exercise-sync",
+      "schedule": "0 5 * * *"
+    }
+  ]
+}
